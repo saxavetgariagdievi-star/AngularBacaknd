@@ -1,0 +1,40 @@
+/* Ana konteyner (Məhsulların düzüldüyü sahə) */
+div {
+    display: inline-block; /* Elementləri yan-yana düzmək üçün */
+    width: calc(25% - 20px); /* Hər sətirdə 4 məhsul (boşluqları çıxmaqla) */
+    margin: 10px;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 600;
+    color: #2c3e50;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+/* Kartın üzərinə gəldikdə (Hover) */
+div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    border-color: #3498db;
+    color: #3498db;
+}
+
+/* Router Outlet-in gələcəyi yer üçün stil */
+router-outlet + * {
+    display: block;
+    margin-top: 30px;
+    padding: 25px;
+    background-color: #f9f9f9;
+    border-radius: 15px;
+    border-left: 5px solid #3498db;
+}
+
+/* Mobil cihazlar üçün uyğunlaşdırma (Responsive) */
+@media (max-width: 768px) {
+    div {
+        width: calc(50% - 20px); /* Mobildə yan-yana 2 məhsul */
+    }
+}

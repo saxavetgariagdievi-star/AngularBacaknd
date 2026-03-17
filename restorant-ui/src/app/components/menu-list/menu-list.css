@@ -1,0 +1,84 @@
+/* Page */
+body{
+  background: #f5f7fb;
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin:0;
+}
+
+/* Container */
+.menu-container{
+  max-width:1100px;
+  margin:50px auto;
+  padding:20px;
+}
+
+/* Menu Card */
+.menu-card{
+  background:#f8f8f8;
+  padding:30px;
+  border-radius:14px;
+  margin-bottom:40px;
+  box-shadow:0 8px 25px rgba(0, 0, 0, 0.08);
+  border-left:6px solid #ac0e48;
+}
+
+/* Menu title */
+.menu-title{
+  font-size:30px;
+  margin-bottom:6px;
+  color:#17d3ec;
+}
+
+/* Menu description */
+.menu-description{
+  color:#8c9a28;
+  font-size: 28px;
+  margin-bottom:25px;
+}
+
+/* Product grid */
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:20px;
+  color: #5709e7;
+}
+
+/* Product card */
+.product-card{
+  background:#4d7744;
+  padding:18px;
+  border-radius:10px;
+  border:1px solid #eee;
+  transition:all 0.25s ease;
+  position:relative;
+}
+
+/* Hover effect */
+.product-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.12);
+  border-color:#02091a;
+}
+
+/* Product name */
+.product-name{
+  font-size:24px;
+  margin-bottom:5px;
+  color:#05c03d;
+}
+
+/* Product description */
+.product-description{
+  font-size:20px;
+  color:#fffcfc;
+  margin-bottom:12px;
+}
+
+/* Price */
+.product-price{
+  font-size:20px;
+  color:#ff7a18;
+  font-weight:600;
+}
+

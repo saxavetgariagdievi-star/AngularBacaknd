@@ -1,0 +1,35 @@
+<div class="menu-container">
+
+    <div *ngFor="let menu of menus" class="menu-card">
+
+        <h2 class="menu-title">
+            {{ menu.name }}
+        </h2>
+
+        <p class="menu-description">
+            {{ menu.description }}
+        </p>
+
+        <div class="products">
+
+            <div *ngFor="let product of menu.products" class="product-card">
+
+                <h4 class="product-name">
+                    {{ product.name }}
+                </h4>
+
+                <p class="product-description">
+                    {{ product.description }}
+                </p>
+
+                <b class="product-price">
+                    {{ product.price | currency:'$' }}
+                </b>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
