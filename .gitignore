@@ -1,0 +1,11 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.DS_Store
+
+# Angular
+restorant-ui/node_modules/
+restorant-ui/dist/
+restorant-ui/.angular/cache/
